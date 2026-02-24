@@ -1,0 +1,15 @@
+Manager
+{
+  "email":"abc@gmail.com",
+  "password":"abc"
+}
+Support
+{
+  "email":"support@gmail.com",
+  "password":"support"
+}
+User
+{
+  "email":"user@gmail.com",
+  "password":"user"
+}
